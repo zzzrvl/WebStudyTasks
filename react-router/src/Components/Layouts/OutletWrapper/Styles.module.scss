@@ -1,0 +1,24 @@
+.layout {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-height: 100dvh;
+  background: var(--main-color);
+}
+
+.body {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 7fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.content {
+  min-width: 0;
+}
+
+@media (max-width: 680px) {
+  .body {
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+  }
+}

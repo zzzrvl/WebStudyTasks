@@ -1,0 +1,64 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 40px;
+  border-bottom: 2px solid #d9d9d9;
+  background: var(--white-color);
+
+  &__logo {
+    cursor: pointer;
+    color: var(--blue-color);
+    font-weight: 700;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid var(--blue-2-color);
+    outline-offset: 3px;
+  }
+
+  &__accountBlock {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  &__text {
+    &_role {
+      @include text_input();
+      color: var(--black-3-color);
+    }
+  }
+
+  &__list {
+    position: absolute;
+    border: 1px solid #d9d9d9;
+    border-radius: 8px;
+    background-color: #fff;
+    top: 100%;
+    width: 100%;
+    overflow: hidden;
+
+    &_item {
+      @include text_input();
+      padding: 10px 20px;
+      cursor: pointer;
+
+      &:hover {
+        background-color: var(--ultra-light-grey-color);
+      }
+
+      &_exit {
+        color: var(--red-color);
+      }
+    }
+  }
+}
+
+@media (max-width: 680px) {
+  .header {
+    padding: 16px 20px;
+  }
+}

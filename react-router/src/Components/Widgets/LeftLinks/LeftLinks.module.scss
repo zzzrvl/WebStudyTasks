@@ -1,0 +1,31 @@
+.container {
+  &__links {
+    padding: 16px 0;
+    border: 1px solid #cdcdcd;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__link {
+    display: block;
+    padding: 12px 20px;
+    @include text_subtitle();
+    color: var(--black-3-color);
+
+    &:hover {
+      color: var(--blue-color);
+    }
+
+    &_active {
+      color: var(--blue-color);
+      background: var(--main-color);
+      font-weight: 700;
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--blue-2-color);
+      outline-offset: -2px;
+    }
+  }
+}

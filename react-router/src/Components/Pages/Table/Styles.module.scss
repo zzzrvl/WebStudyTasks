@@ -1,0 +1,85 @@
+.table {
+  background-color: #fff;
+  border: 1px solid #d9d9d9;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  &__line {
+    display: contents;
+    cursor: pointer;
+
+    &:not(:last-child) > * {
+      border-bottom: 1px solid var(--ultra-light-grey-color);
+    }
+
+    & > a,
+    & > div {
+      align-items: center;
+
+      &:first-child {
+        padding-left: 32px;
+      }
+
+      &:last-child {
+        padding-right: 32px;
+      }
+    }
+  }
+
+  &__row {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: inherit;
+    color: var(--black-color);
+
+    &:hover {
+      background: var(--main-color);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--blue-2-color);
+      outline-offset: -2px;
+    }
+  }
+
+  &__title {
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    min-width: 0;
+  }
+
+  &__item {
+    padding: 12px 20px;
+    @include text_table_text();
+    text-wrap: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    min-width: 0;
+
+    &:has(i) {
+      display: grid;
+      align-items: center;
+      grid-template-columns: 1fr auto;
+    }
+
+    &_icons {
+      display: flex;
+      gap: 5px;
+    }
+  }
+}
+
+@media (max-width: 680px) {
+  .table {
+    &__title,
+    &__item,
+    &__line > :first-child,
+    &__line > :last-child {
+      padding: 8px;
+      overflow-wrap: anywhere;
+    }
+  }
+}
