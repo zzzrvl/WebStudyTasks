@@ -1,0 +1,29 @@
+.page {
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  padding: 20px;
+  background: #f7f7f8;
+}
+
+.form {
+  display: grid;
+  gap: 16px;
+  width: min(100%, 500px);
+  padding: clamp(16px, 5vw, 32px);
+  border-radius: var(--small-border-radius);
+  background: #fff;
+
+  button:focus-visible {
+    outline: 2px solid var(--blue-2-color);
+    outline-offset: 3px;
+  }
+}
+
+.title {
+  margin-bottom: 8px;
+  color: var(--blue-color);
+  font-size: clamp(20px, 5vw, 24px);
+  font-weight: 700;
+  line-height: 1.2;
+}
