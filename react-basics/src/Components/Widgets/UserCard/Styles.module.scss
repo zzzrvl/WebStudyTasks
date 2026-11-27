@@ -1,0 +1,19 @@
+.userCard {
+  display: grid;
+  gap: 6px;
+  padding: 16px;
+  border: 1px solid var(--light-color);
+  border-radius: 12px;
+  background: #fff;
+
+  h3 {
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  p {
+    font-size: 14px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+}
