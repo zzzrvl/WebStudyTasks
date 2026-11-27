@@ -1,0 +1,22 @@
+.contextComponent {
+  display: grid;
+  gap: 16px;
+  padding: clamp(16px, 4vw, 24px);
+  border: 1px solid var(--light-grey-color);
+  border-radius: var(--small-border-radius);
+}
+
+.details {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 12px 20px;
+  line-height: 1.4;
+
+  dt {
+    font-weight: 600;
+  }
+
+  dd {
+    overflow-wrap: anywhere;
+  }
+}

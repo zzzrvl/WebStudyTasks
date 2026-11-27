@@ -1,0 +1,18 @@
+.reduxComponent {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  h2 {
+    font-size: clamp(20px, 4vw, 26px);
+    line-height: 1.3;
+  }
+}
